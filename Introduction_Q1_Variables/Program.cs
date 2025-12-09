@@ -1,0 +1,32 @@
+﻿
+
+int enemy_health = 100;
+double game_currency = 2500.0;
+string player_name = "John Doe";
+bool is_alive = true;
+char patrol_state = 'S';
+byte player_age = 25;
+long score = 1000000000;
+decimal price = 100.50m;
+int? null_variable = null;
+float speed = 167.5f;
+const double Pi = 3.14159;
+const string CompanyName = "ABC Corporation";
+const int MaxRetries = 3;
+const double Gravity = 9.8;
+const int MonthsInYear = 12;
+Console.WriteLine("Enemy Health: " + enemy_health);
+Console.WriteLine("Game Currency: " + game_currency);
+Console.WriteLine("Player Name: " + player_name);
+Console.WriteLine("Is Alive: " + is_alive);
+Console.WriteLine("Patrol State: " + patrol_state);
+Console.WriteLine("Player Age: " + player_age);
+Console.WriteLine("Score: " + score);
+Console.WriteLine("Price: " + price);
+Console.WriteLine("Null Variable: " + null);
+Console.WriteLine("Speed: " + speed);
+Console.WriteLine("Pi: " + Pi);
+Console.WriteLine("Company Name: " + CompanyName);
+Console.WriteLine("Max Retries: " + MaxRetries);
+Console.WriteLine("Gravity: " + Gravity);
+Console.WriteLine("Months In Year: " + MonthsInYear);
